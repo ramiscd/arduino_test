@@ -20,6 +20,7 @@ No PowerShell:
 ```powershell
 winget install --id ArduinoSA.CLI -e
 arduino-cli core install arduino:avr     # suporte à placa Uno
+arduino-cli lib install Servo            # biblioteca dos servos (exercício 2)
 iwr https://wokwi.com/ci/install.ps1 -useb | iex
 ```
 
@@ -64,3 +65,4 @@ wokwi-cli --timeout 5000 --expect-text "LED desligado" exercicios/01-piscar-led
 ## Exercícios
 
 1. [Piscar um LED](exercicios/01-piscar-led/README.md)
+2. [Carrinho com garra](exercicios/02-carrinho-garra/README.md)

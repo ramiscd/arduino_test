@@ -1,0 +1,244 @@
+{
+  "version": 1,
+  "author": "estudos",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 220,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "esqF",
+      "top": 0,
+      "left": 0,
+      "attrs": {
+        "color": "green",
+        "label": "ESQ frente"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "esqR",
+      "top": 0,
+      "left": 90,
+      "attrs": {
+        "color": "red",
+        "label": "ESQ re"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "dirF",
+      "top": 0,
+      "left": 210,
+      "attrs": {
+        "color": "green",
+        "label": "DIR frente"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "dirR",
+      "top": 0,
+      "left": 300,
+      "attrs": {
+        "color": "red",
+        "label": "DIR re"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 100,
+      "left": 0,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 100,
+      "left": 90,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": 100,
+      "left": 210,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r4",
+      "top": 100,
+      "left": 300,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "base",
+      "top": 150,
+      "left": 420,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "braco",
+      "top": 280,
+      "left": 420,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "garra",
+      "top": 410,
+      "left": 420,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "uno:5",
+      "r1:2",
+      "green",
+      []
+    ],
+    [
+      "r1:1",
+      "esqF:A",
+      "green",
+      []
+    ],
+    [
+      "uno:6",
+      "r2:2",
+      "red",
+      []
+    ],
+    [
+      "r2:1",
+      "esqR:A",
+      "red",
+      []
+    ],
+    [
+      "uno:3",
+      "r3:2",
+      "green",
+      []
+    ],
+    [
+      "r3:1",
+      "dirF:A",
+      "green",
+      []
+    ],
+    [
+      "uno:11",
+      "r4:2",
+      "red",
+      []
+    ],
+    [
+      "r4:1",
+      "dirR:A",
+      "red",
+      []
+    ],
+    [
+      "esqF:C",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esqR:C",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "dirF:C",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "dirR:C",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "uno:8",
+      "base:PWM",
+      "orange",
+      []
+    ],
+    [
+      "uno:5V",
+      "base:V+",
+      "red",
+      []
+    ],
+    [
+      "uno:GND.2",
+      "base:GND",
+      "black",
+      []
+    ],
+    [
+      "uno:9",
+      "braco:PWM",
+      "orange",
+      []
+    ],
+    [
+      "uno:5V",
+      "braco:V+",
+      "red",
+      []
+    ],
+    [
+      "uno:GND.2",
+      "braco:GND",
+      "black",
+      []
+    ],
+    [
+      "uno:10",
+      "garra:PWM",
+      "orange",
+      []
+    ],
+    [
+      "uno:5V",
+      "garra:V+",
+      "red",
+      []
+    ],
+    [
+      "uno:GND.2",
+      "garra:GND",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

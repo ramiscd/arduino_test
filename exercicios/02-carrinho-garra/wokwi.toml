@@ -1,0 +1,8 @@
+# Configuração do simulador Wokwi
+[wokwi]
+version = 1
+# Arquivos criados pela compilação
+firmware = 'build/02-carrinho-garra.ino.hex'
+elf = 'build/02-carrinho-garra.ino.elf'
+# Abre a comunicação serial para outros programas (o visualizador em Python)
+rfc2217ServerPort = 4000
