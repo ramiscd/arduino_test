@@ -1,0 +1,15 @@
+{
+  // Tarefas do VS Code. Abra um arquivo do exercício antes de executar.
+  "version": "2.0.0",
+  "tasks": [
+    {
+      // Ctrl+Shift+B: compila o exercício do arquivo aberto
+      "label": "Compilar exercicio",
+      "type": "process",
+      "command": "arduino-cli",
+      "args": ["compile", "--fqbn", "arduino:avr:uno", "--output-dir", "${fileDirname}/build", "${fileDirname}"],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    }
+  ]
+}

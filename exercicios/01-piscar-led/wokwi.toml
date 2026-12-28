@@ -1,0 +1,6 @@
+# Configuração do simulador Wokwi
+[wokwi]
+version = 1
+# Arquivos criados pela compilação
+firmware = 'build/01-piscar-led.ino.hex'
+elf = 'build/01-piscar-led.ino.elf'
